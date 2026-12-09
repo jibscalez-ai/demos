@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Edge's Roofing Co · Hamilton roofers since 1950 (Demo)</title>
+<meta name="description" content="Family-owned since 1950, Edge's Roofing Co handles roof replacement, repairs, skylights and eavestroughs across Hamilton, Burlington, Ancaster, Dundas and Stoney Creek.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#1c1d20">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Edge's Roofing Co · Demo website by ContractorLabz">
+<meta property="og:description" content="Hamilton's oldest established roofing company. A demo website built for Edge's Roofing.">
+<meta property="og:image" content="og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="hero-poster.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"RoofingContractor","name":"Edge's Roofing Co","foundingDate":"1950","telephone":"+1-905-527-3575","email":"generalinfo@edgesroofing.ca","address":{"@type":"PostalAddress","streetAddress":"26 Nightingale St","addressLocality":"Hamilton","addressRegion":"ON","postalCode":"L8L 1R6","addressCountry":"CA"},"areaServed":["Hamilton","Burlington","Ancaster","Dundas","Stoney Creek"],"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"54"}}</script>
+<style>
+:root{--ink:#1c1d20;--ink2:#2a2c30;--brick:#9e3d28;--copper:#c9773a;--cream:#f4ede2;--paper:#faf7f2;--mute:#6b6862;--r:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.serif{font-family:Fraunces,Georgia,serif;letter-spacing:-.015em}
+.demo{position:relative;z-index:30;background:#0B1424;color:#fff;font-size:13.5px;text-align:center;padding:9px 16px}
+.demo b{color:#FF7A1A;letter-spacing:.08em}.demo a{color:#FF7A1A;font-weight:700}
+header{position:absolute;left:0;right:0;z-index:20}
+.nav{display:flex;align-items:center;justify-content:space-between;height:84px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
+.logo svg{width:44px;height:44px}.logo b{display:block;font-family:Fraunces,serif;font-size:21px;line-height:1}
+.logo small{display:block;font-size:10.5px;letter-spacing:.22em;color:#e4c9a8;margin-top:4px}
+.links{display:flex;gap:28px;align-items:center}.links a{color:#f1ebe2;text-decoration:none;font-weight:600;font-size:15px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--copper);color:#1c1d20;text-decoration:none;font-weight:800;padding:14px 24px;border-radius:999px;border:0;font-size:16px;cursor:pointer;transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(201,119,58,.35)}
+.btn.line{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.7)}
+.hero{position:relative;height:100svh;min-height:640px;max-height:900px;overflow:hidden;color:#fff;background:#111}
+.layer{position:absolute;inset:0;will-change:transform}
+.hero video,.hero .poster{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover}
+.shade{background:linear-gradient(180deg,rgba(17,17,19,.55) 0%,rgba(17,17,19,.15) 35%,rgba(17,17,19,.55) 70%,rgba(17,17,19,.92) 100%),linear-gradient(90deg,rgba(17,17,19,.65),transparent 65%)}
+.roofline{top:auto;bottom:-2px;height:34%;}
+.roofline svg{width:100%;height:100%}
+.hero-copy{position:relative;z-index:5;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:clamp(40px,13vh,120px)}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#f0cfaa}
+.eyebrow:before{content:"";width:34px;height:2px;background:var(--copper)}
+.hero h1{font-size:clamp(42px,6.4vw,86px);line-height:1;margin:18px 0 18px;max-width:900px;font-weight:700}
+.hero h1 em{font-style:italic;color:#f0cfaa;font-weight:500}
+.hero p{font-size:clamp(17px,1.6vw,20px);max-width:620px;color:#e8e1d6;margin:0 0 30px}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.rating{display:inline-flex;align-items:center;gap:10px;margin-top:26px;font-size:15px;color:#e8e1d6}.rating b{color:#fff}.stars{color:#f5b942;letter-spacing:2px}
+.trust{background:var(--ink);color:var(--cream)}
+.trust .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 26px;padding:22px 24px;font-weight:700;font-size:14.5px;letter-spacing:.02em}
+.trust span{display:flex;align-items:center;gap:10px}.trust i{width:8px;height:8px;border-radius:50%;background:var(--copper);display:inline-block}
+section{padding:110px 0}
+.kicker{font-size:13px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--brick)}
+h2{font-family:Fraunces,serif;font-size:clamp(34px,4.2vw,56px);line-height:1.05;margin:12px 0 18px;letter-spacing:-.02em}
+.lead{font-size:19px;color:var(--mute);max-width:640px}
+.about{display:grid;grid-template-columns:1.05fr 1fr;gap:70px;align-items:center}
+.frame{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:4/5;background:#ddd}
+.frame img{position:absolute;inset:-10% 0;height:120%;width:100%;object-fit:cover;will-change:transform}
+.stamp{position:absolute;right:-22px;bottom:34px;background:var(--brick);color:#fff;border-radius:50%;width:150px;height:150px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-family:Fraunces,serif;box-shadow:0 18px 40px rgba(0,0,0,.25);z-index:2}
+.stamp b{font-size:40px;line-height:1}.stamp small{font-family:Inter;font-size:11px;letter-spacing:.18em;margin-top:4px}
+.about-wrap{position:relative}
+.about p{font-size:17.5px;color:#46433e}
+.pill-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.pill{background:#efe6d8;border-radius:999px;padding:8px 16px;font-weight:700;font-size:14px}
+.services{background:var(--cream)}
+.sgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:46px}
+.svc{background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:0 1px 0 rgba(0,0,0,.04);transition:transform .35s,box-shadow .35s}
+.svc:hover{transform:translateY(-6px);box-shadow:0 22px 40px rgba(60,40,20,.12)}
+.svc .ph{aspect-ratio:16/10;overflow:hidden}.svc .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s}.svc:hover .ph img{transform:scale(1.06)}
+.svc div.t{padding:22px 24px 26px}.svc h3{font-family:Fraunces,serif;font-size:23px;margin:0 0 6px}.svc p{margin:0;color:var(--mute)}
+.note{margin-top:30px;background:var(--ink);color:var(--cream);border-radius:var(--r);padding:26px 30px;display:flex;gap:30px;flex-wrap:wrap;justify-content:space-between}
+.note b{color:#f0cfaa}
+.work{background:var(--ink);color:#fff;overflow:hidden}
+.work .lead{color:#b9b2a8}
+.strip{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:280px 280px;gap:16px;margin-top:46px}
+.strip figure{margin:0;border-radius:14px;overflow:hidden;position:relative}
+.strip figure:first-child{grid-row:span 2}
+.strip img{position:absolute;inset:-12% 0;width:100%;height:124%;object-fit:cover;will-change:transform}
+.credit{margin-top:14px;color:#8d867c;font-size:13px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+.step{border-top:2px solid var(--ink);padding-top:20px}.step span{font-family:Fraunces,serif;font-size:44px;color:var(--copper);line-height:1}
+.step h3{margin:8px 0 6px;font-size:20px}.step p{margin:0;color:var(--mute)}
+.reviews{background:var(--cream)}
+.rgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+blockquote{margin:0;background:#fff;border-radius:var(--r);padding:30px;position:relative}
+blockquote:before{content:"\201C";font-family:Fraunces,serif;font-size:90px;line-height:.6;color:var(--copper);display:block;height:34px}
+blockquote p{font-size:17px;margin:0 0 16px}cite{font-style:normal;font-weight:800}cite small{display:block;font-weight:500;color:var(--mute);font-size:13px}
+.visit{display:grid;grid-template-columns:1fr 1.2fr;gap:50px;align-items:stretch}
+.map{border-radius:var(--r);overflow:hidden;min-height:380px;background:#e7e1d7}.map iframe{width:100%;height:100%;border:0;min-height:380px}
+.areas{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 26px}.areas span{border:1.5px solid #d9cfc0;border-radius:999px;padding:8px 16px;font-weight:600}
+.addr a{font-weight:700}
+.quote{background:var(--brick);color:#fff;border-radius:24px;padding:56px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.quote h2{color:#fff}.quote p{color:#f3d9cd}
+form{background:#fff;border-radius:16px;padding:26px;color:var(--ink)}
+form input,form select,form textarea{width:100%;padding:13px 14px;border:1.5px solid #e2dbd0;border-radius:10px;font:inherit;margin-bottom:10px;background:#fff}
+form .btn{width:100%;justify-content:center}
+.ok{display:none;margin-top:12px;background:#eef8f0;border:1px solid #a8d8b4;border-radius:10px;padding:12px;font-size:14px}
+footer{background:#121315;color:#bdb6ab;padding:70px 0 120px;font-size:15px}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}footer h4{color:#fff;margin:0 0 12px;font-size:15px;letter-spacing:.08em;text-transform:uppercase}
+footer a{color:#f0cfaa;text-decoration:none}footer .logo{color:#fff}
+.fine{margin-top:44px;padding-top:22px;border-top:1px solid #2b2c30;font-size:13px;color:#8a847a}
+.callbar{display:none}
+.js .reveal{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}.reveal.in{opacity:1;transform:none}
+.demo .short{display:none}
+@media (max-width:900px){
+ .links a:not(.btn){display:none}.links .btn{padding:11px 16px;font-size:14px}
+ section{padding:76px 0}.about,.visit,.quote{grid-template-columns:1fr}.quote{padding:32px 22px}
+ .sgrid,.rgrid,.steps{grid-template-columns:1fr}.strip{grid-template-columns:1fr 1fr;grid-template-rows:220px 160px 160px}.strip figure:first-child{grid-column:span 2;grid-row:auto}
+ .stamp{right:12px;width:118px;height:118px}.stamp b{font-size:32px}
+ .fgrid{grid-template-columns:1fr}.trust .wrap{justify-content:flex-start}
+ .callbar{display:flex;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:40;background:var(--copper);border-radius:999px;justify-content:center;padding:15px;font-weight:800;text-decoration:none;color:#1c1d20;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+ .hero-copy{padding-bottom:clamp(48px,16vh,140px)}
+}
+@media (max-width:560px){.links .btn{display:none}.demo .long{display:none}.demo .short{display:inline}.demo{font-size:12.5px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<div class="demo"><b>DEMO</b> · <span class="long">A sample website built by ContractorLabz for Edge's Roofing Co. Not the official site. </span><span class="short">Sample site by ContractorLabz, not the official site.</span> Like it? <a href="tel:+15878975636">Call Jib at 587-897-5636</a> for a 15-minute chat.</div>
+
+<header><div class="wrap nav">
+ <a class="logo" href="#top" aria-label="Edge's Roofing Co home">
+  <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 34 32 12l24 22" fill="none" stroke="#c9773a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M23 30v18h18M23 39h13" fill="none" stroke="#f4ede2" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <span><b>Edge's Roofing Co.</b><small>EST. 1950 · HAMILTON</small></span></a>
+ <nav class="links"><a href="#services">Services</a><a href="#work">Our work</a><a href="#about">About</a><a href="#reviews">Reviews</a><a class="btn" href="tel:+19055273575">Call 905-527-3575</a></nav>
+</div></header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+ <div class="layer" data-speed="0.38"><video id="hv" autoplay muted loop playsinline preload="auto" poster="hero-poster.jpg"><source src="hero.mp4" type="video/mp4"></video></div>
+ <div class="layer shade"></div>
+ <div class="layer roofline" data-speed="0.16"><svg viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true"><path fill="rgba(17,17,19,.55)" d="M0 300V210l90-60 90 60v-30l120-90 120 90v40h60l70-55 70 55v-20l110-80 110 80v30h50l80-70 80 70v-25l95-65 95 65v20l70-50 70 50v100z"/><path fill="rgba(17,17,19,.9)" d="M0 300v-50l120-70 120 70v-15l90-55 90 55v25h80l110-85 110 85v-20l70-45 70 45v30h60l100-80 100 80v-10l90-60 90 60v60z"/></svg></div>
+ <div class="wrap hero-copy" data-speed="-0.12">
+  <span class="eyebrow">Hamilton's oldest established roofer</span>
+  <h1 class="serif">Protecting Hamilton homes for <em>three generations.</em></h1>
+  <p>Family-owned since 1950. Roof replacement and repairs, skylights, eavestroughs, soffit and fascia across Hamilton, Burlington, Ancaster, Dundas and Stoney Creek.</p>
+  <div class="cta-row"><a class="btn" href="tel:+19055273575">Call 905-527-3575</a><a class="btn line" href="#estimate">Book a free estimate</a></div>
+  <div class="rating"><span class="stars">★★★★★</span><span><b>4.9</b> on Google · 54 reviews</span></div>
+ </div>
+</section>
+
+<div class="trust"><div class="wrap"><span><i></i>Est. 1950</span><span><i></i>Third-generation family business</span><span><i></i>Licensed &amp; insured</span><span><i></i>BBB A+ rating</span><span><i></i>Velux® certified installer</span></div></div>
+
+<section id="about"><div class="wrap about">
+ <div class="about-wrap reveal"><div class="frame"><img data-speed="0.08" src="img/family-truck.webp" alt="The Edge's Roofing family with their vintage green GMC truck" loading="lazy" width="1800" height="1200"></div><div class="stamp"><b>1950</b><small>FAMILY OWNED</small></div></div>
+ <div class="reveal">
+  <span class="kicker">Our story</span>
+  <h2>A Hamilton family that simply loves roofing.</h2>
+  <p>Edge's Roofing Co. was founded by Frank Edge in 1950. More than seven decades later, the third generation of the family is still on the job, protecting homes and businesses across Hamilton and the surrounding area.</p>
+  <p>The way we see it, the health of your family depends on what's over their heads. So every roof gets the same careful work ethic that's been passed down through three generations.</p>
+  <div class="pill-row"><span class="pill">Residential &amp; commercial</span><span class="pill">Insurance claims</span><span class="pill">Municipal social service programs</span></div>
+ </div>
+</div></section>
+
+<section class="services" id="services"><div class="wrap">
+ <span class="kicker">What we do</span><h2 class="reveal">Everything over your head, done right.</h2>
+ <p class="lead">From a full tear-off to a single leaky skylight, every job starts with a free inspection and an honest estimate based on what we actually see.</p>
+ <div class="sgrid">
+  <article class="svc reveal"><div class="ph"><img src="img/home-brick-2.webp" alt="Brick home with a new dark shingle roof" loading="lazy"></div><div class="t"><h3>Roof replacement &amp; repair</h3><p>Residential and commercial roofs, from storm damage and leaks to complete replacements.</p></div></article>
+  <article class="svc reveal"><div class="ph"><img src="img/dormers-autumn.webp" alt="Home with dormers and a freshly shingled roof" loading="lazy"></div><div class="t"><h3>Flat &amp; low-slope roofing</h3><p>Low-slope applications for additions, porches and commercial buildings.</p></div></article>
+  <article class="svc reveal"><div class="ph"><img src="img/dormer.webp" alt="Mansard-style dormer roof surrounded by trees" loading="lazy"></div><div class="t"><h3>Roof inspections</h3><p>A free at-home consultation: we inspect the roof, then give you an estimate based on what we find.</p></div></article>
+  <article class="svc reveal"><div class="ph"><img src="img/skylight.webp" alt="New skylight set into a shingle roof" loading="lazy"></div><div class="t"><h3>Skylights</h3><p>Bring natural light and fresh air inside, installed by Velux® certified installers.</p></div></article>
+  <article class="svc reveal"><div class="ph"><img src="img/brick-garage.webp" alt="Brick home with clean eavestroughs and fascia" loading="lazy"></div><div class="t"><h3>Eavestroughs, soffit &amp; fascia</h3><p>Seamless eavestroughs, leaf guards, cleaning and repairs to keep water off your siding and out of your basement.</p></div></article>
+  <article class="svc reveal"><div class="ph"><img src="img/vents.webp" alt="Roof vents installed on a shingle roof" loading="lazy"></div><div class="t"><h3>Roof ventilation</h3><p>Proper ventilation wicks away moisture so your roof and attic last longer.</p></div></article>
+ </div>
+ <div class="note reveal"><span><b>Insurance claim?</b> We work closely with adjusters to get your repairs moving as soon as possible.</span><span><b>Trusted materials:</b> IKO · BP · Henry®/Bakor · Velux® · Lomanco · Maximum Ventilation</span></div>
+</div></section>
+
+<section class="work" id="work"><div class="wrap">
+ <span class="kicker" style="color:#e4a46e">Our work</span><h2 class="reveal">Our roofs speak for themselves.</h2>
+ <p class="lead">Residential and commercial, flat to low-slope, across Hamilton and the surrounding area.</p>
+ <div class="strip">
+  <figure><img data-speed="0.1" src="img/home-brick.webp" alt="Finished roof on a brick home with an Edge's Roofing lawn sign" loading="lazy"></figure>
+  <figure><img data-speed="0.14" src="img/skylights-aerial.webp" alt="Aerial view of a new roof with two skylights" loading="lazy"></figure>
+  <figure><img data-speed="0.06" src="img/heritage-church.webp" alt="Heritage brick building with a lift during roof work" loading="lazy"></figure>
+  <figure><img data-speed="0.12" src="img/nailing.webp" alt="Roofer nailing new shingles" loading="lazy"></figure>
+  <figure><img data-speed="0.08" src="img/colonial.webp" alt="Two-storey home with a new roof" loading="lazy"></figure>
+ </div>
+ <p class="credit">Photos from Edge's Roofing's own project gallery.</p>
+</div></section>
+
+<section><div class="wrap">
+ <span class="kicker">How it works</span><h2 class="reveal">Three steps to a roof you don't think about.</h2>
+ <div class="steps">
+  <div class="step reveal"><span>01</span><h3>Call or book online</h3><p>Tell us what's going on. Leak, storm damage or just an old roof.</p></div>
+  <div class="step reveal"><span>02</span><h3>Free at-home inspection</h3><p>We come out, look at your roof and give you an estimate based on what we see.</p></div>
+  <div class="step reveal"><span>03</span><h3>The work, done clean</h3><p>Our crew does the job and leaves your property the way they found it, plus a new roof.</p></div>
+ </div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap">
+ <span class="kicker">Reviews</span><h2 class="reveal">What Hamilton homeowners say.</h2>
+ <div class="rgrid">
+  <blockquote class="reveal"><p>The installation crew was a well oiled machine… when they left it was as if they were never here, with the exception of a beautiful new roof.</p><cite>Moore<small>Ancaster</small></cite></blockquote>
+  <blockquote class="reveal"><p>Jeff was professional, honest and genuinely kind. The work was done quickly and they were wonderful to our curious kindergartner who asked a million questions.</p><cite>Molnar<small>Hamilton</small></cite></blockquote>
+  <blockquote class="reveal"><p>Their quote was spot-on and best of all we have newly shingled roofs on our gazebo, shed, and outdoor bar area that all look great.</p><cite>Carson<small>Burlington</small></cite></blockquote>
+ </div>
+</div></section>
+
+<section id="visit"><div class="wrap visit">
+ <div class="reveal">
+  <span class="kicker">Find us</span><h2>Rooted in Hamilton.</h2>
+  <p class="addr"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=26+Nightingale+St,+Hamilton,+ON+L8L+1R6" target="_blank" rel="noopener">26 Nightingale St, Hamilton, ON L8L 1R6 →</a></p>
+  <p>Serving homes and businesses in:</p>
+  <div class="areas"><span>Hamilton</span><span>Burlington</span><span>Ancaster</span><span>Dundas</span><span>Stoney Creek</span></div>
+  <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=26+Nightingale+St,+Hamilton,+ON+L8L+1R6" target="_blank" rel="noopener">Get directions</a>
+ </div>
+ <div class="map reveal"><iframe title="Map to Edge's Roofing Co" loading="lazy" src="https://www.google.com/maps?q=26+Nightingale+St,+Hamilton,+ON+L8L+1R6&amp;output=embed"></iframe></div>
+</div></section>
+
+<section id="estimate" style="padding-top:0"><div class="wrap"><div class="quote reveal">
+ <div><span class="kicker" style="color:#f6c9a8">Free estimate</span><h2>Let's take a look at your roof.</h2><p>Send a request or call us at <a href="tel:+19055273575" style="color:#fff;font-weight:800">905-527-3575</a>. We'll set up your free estimate or roof inspection.</p></div>
+ <form onsubmit="event.preventDefault();document.getElementById('ok').style.display='block'">
+  <input placeholder="Your name" required autocomplete="name"><input placeholder="Phone number" type="tel" required autocomplete="tel"><input placeholder="Address" autocomplete="street-address">
+  <select><option>What do you need?</option><option>Roof replacement</option><option>Roof repair / leak</option><option>Skylight</option><option>Eavestrough, soffit &amp; fascia</option><option>Inspection</option></select>
+  <button class="btn" type="submit">Request my free estimate</button>
+  <div class="ok" id="ok"><b>Demo:</b> in the full version this request texts Edge's Roofing within a minute, lands in a lead list, and the homeowner gets an instant "we got it" text back.</div>
+ </form>
+</div></div></section>
+</main>
+
+<footer><div class="wrap">
+ <div class="fgrid">
+  <div><a class="logo" href="#top"><svg viewBox="0 0 64 64" width="44" height="44" aria-hidden="true"><path d="M8 34 32 12l24 22" fill="none" stroke="#c9773a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M23 30v18h18M23 39h13" fill="none" stroke="#f4ede2" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Edge's Roofing Co.</b><small>EST. 1950 · HAMILTON</small></span></a><p style="margin-top:18px;max-width:340px">Family owned and operated, protecting families and their investments since 1950.</p></div>
+  <div><h4>Contact</h4><p><a href="tel:+19055273575">905-527-3575</a><br><a href="mailto:generalinfo@edgesroofing.ca">generalinfo@edgesroofing.ca</a><br><a href="https://www.instagram.com/edgesroofingco/" target="_blank" rel="noopener">@edgesroofingco</a></p></div>
+  <div><h4>Visit</h4><p><a href="https://www.google.com/maps/dir/?api=1&amp;destination=26+Nightingale+St,+Hamilton,+ON+L8L+1R6" target="_blank" rel="noopener">26 Nightingale St<br>Hamilton, ON L8L 1R6</a></p></div>
+ </div>
+ <div class="fine">Demo website designed by ContractorLabz for Edge's Roofing Co. Content and photos from Edge's Roofing's public website and Google listing. Hero video is AI-generated mood footage, not a specific Edge's Roofing job.</div>
+</div></footer>
+<a class="callbar" href="tel:+19055273575">Tap to call 905-527-3575</a>
+
+<script>
+(()=>{const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;const v=document.getElementById('hv');
+if(rm){v.removeAttribute('autoplay');v.pause();}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+if(rm)return;const els=[...document.querySelectorAll('[data-speed]')];let t=false;
+function f(){const h=Math.min(innerHeight,1000);for(const el of els){const s=+el.dataset.speed;const r=el.parentElement.getBoundingClientRect();
+ if(r.bottom<-200||r.top>h+200)continue;const c=(r.top+r.height/2)-h/2;el.style.transform=`translate3d(0,${(-c*s).toFixed(1)}px,0)`;}t=false}
+addEventListener('scroll',()=>{if(!t){t=true;requestAnimationFrame(f)}},{passive:true});addEventListener('resize',f);f();})();
+</script>
+</body></html>
