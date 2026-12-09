@@ -1,0 +1,4 @@
+:HL["/demos/edges-3d/_next/static/chunks/1tb8m1m-24xlz.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"wEDA8ePz2HHIgGIWErNzY","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
