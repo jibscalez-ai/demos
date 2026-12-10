@@ -1,8 +1,0 @@
-:HL["/demos/om-mini-pancakes/_next/static/chunks/2qfdd7cu3cb6l.css","style"]
-:HL["/demos/om-mini-pancakes/_next/static/media/29e2a75af8e45044-s.p.2kjei9psvcorz.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/demos/om-mini-pancakes/_next/static/media/61715dc81dd9b4e8-s.p.0ez3bnoxb63ra.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/demos/om-mini-pancakes/om/logo.png","image"]
-:HL["/demos/om-mini-pancakes/om/pc-sauce.png","image"]
-2:[["children",{"s":"__PAGE__","h":160}]]
-1:[["children",{"s":"events","h":96,"c":"$Q2"}]]
-0:{"b":"o2b8hvu6gjg--xZNqCT4C","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

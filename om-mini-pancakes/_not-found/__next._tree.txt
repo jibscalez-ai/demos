@@ -1,5 +1,0 @@
-:HL["/demos/om-mini-pancakes/_next/static/chunks/2qfdd7cu3cb6l.css","style"]
-:HL["/demos/om-mini-pancakes/om/logo.png","image"]
-2:[["children",{"s":"__PAGE__","h":160}]]
-1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"o2b8hvu6gjg--xZNqCT4C","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
